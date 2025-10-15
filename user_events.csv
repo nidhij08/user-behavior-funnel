@@ -1,0 +1,8 @@
+# Load CSV
+df = pd.read_csv('user_events.csv')
+
+# Convert timestamp to datetime
+df['timestamp'] = pd.to_datetime(df['timestamp'])
+
+# Show first few rows
+df.head()
