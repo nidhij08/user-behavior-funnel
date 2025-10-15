@@ -6,7 +6,6 @@ The goal is to understand user drop-offs, calculate conversion rates, and provid
 
 ## Tools & Technologies
 - Python (pandas, matplotlib, seaborn)
-- SQLite (for SQL queries)
 - VS Code (development environment)
 - CSV data file (`data.csv`)
 
